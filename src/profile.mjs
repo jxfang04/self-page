@@ -168,8 +168,6 @@ export default {
         "alt": "Watching the sunset over a harbor skyline"
     }
 ],
-  news: [
-    { date: '2026.10', status: 'Submitted', text: 'Our work BridgeWAM is now available on arXiv and has been submitted to the ICLR 2027 Main Track.', url: 'https://arxiv.org/abs/2610.14746' }
-  ],
+  news: [],
   contact: 'For research conversations or simply to say hello, feel free to reach out. I’d be happy to connect.'
 };
