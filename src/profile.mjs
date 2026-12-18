@@ -50,8 +50,8 @@ export default {
     {
       title: 'BridgeWAM: Bridging Video and Action Experts via Latent Bridge Queries',
       authors: ['Jiaxin Fang', 'Ruitong Liu', 'Zeyu Lai', 'Xingyu Wang', 'Mingyuan Jia', 'Pingyue Sheng', 'Weikang Wan', 'Mengdi Xu', 'Yuxiang Gao'],
-      year: '2026',
-      status: 'Submitted to ICLR 2027 Main Track',
+      year: '2027',
+      venue: 'ICLR',
       arxiv: '2610.14746',
       image: 'assets/bridgewam-teaser.png',
       imageAlt: 'BridgeWAM overview: latent bridge queries connect video and action experts, with simulation and real-world evaluation results.',
@@ -168,6 +168,8 @@ export default {
         "alt": "Watching the sunset over a harbor skyline"
     }
 ],
-  news: [],
+  news: [
+    { date: '2026.12', text: '🎉 BridgeWAM has been accepted at ICLR 2027! Congratulations to the whole team!', url: 'https://arxiv.org/abs/2610.14746' }
+  ],
   contact: 'For research conversations or simply to say hello, feel free to reach out. I’d be happy to connect.'
 };
